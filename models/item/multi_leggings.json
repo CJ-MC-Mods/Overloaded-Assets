@@ -1,6 +1,6 @@
 {
-  "parent": "item/iron_leggings",
+  "parent": "overloaded:item/multi_armor_item",
   "textures": {
-    "all": "overloaded:item/multi_leg"
+    "particle": "overloaded:item/multi_leg"
   }
 }

@@ -1,6 +1,6 @@
 {
-  "parent": "item/iron_boots",
+  "parent": "overloaded:item/multi_armor_item",
   "textures": {
-    "all": "overloaded:item/multi_boot"
+    "particle": "overloaded:item/multi_boot"
   }
 }
