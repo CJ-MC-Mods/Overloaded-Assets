@@ -1,5 +1,5 @@
 {
+  "parent": "minecraft:block/block",
   "loader": "neoforge:obj",
-  "model": "overloaded:models/item/armor/multi_helmet.obj",
-  "flip-v": true
+  "model": "overloaded:models/item/armor/multi_helmet.obj"
 }
